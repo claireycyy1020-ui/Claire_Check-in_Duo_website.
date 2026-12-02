@@ -1,0 +1,357 @@
+/* BODY */
+
+body {
+    background: #E8DFC8;
+    color: #303B2F;
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* HEADER */
+
+header {
+    background: #303B2F;
+    width: 100%;
+    padding: 0 0 32px;
+    text-align: center;
+}
+
+
+/* HERO IMAGE */
+
+header img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 32px;
+}
+
+
+/* PRODUCT TITLE */
+
+h1 {
+    color: #E8DFC8;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 700;
+    max-width: 720px;
+    margin: 0 auto 8px;
+    padding: 0 16px;
+    text-align: center;
+}
+
+
+/* SUBTITLE */
+
+header p {
+    color: #D9B65D;
+    font-size: 18px;
+    line-height: 28px;
+    max-width: 720px;
+    margin: 0 auto 32px;
+    padding: 0 16px;
+    text-align: center;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    background: #D9B65D;
+    color: #303B2F;
+    font-size: 18px;
+    line-height: 28px;
+    padding: 8px 16px;
+    border-radius: 32px;
+    white-space: normal;
+}
+
+
+/* LINKS */
+
+a {
+    color: #303B2F;
+}
+
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 32px 16px 0;
+}
+
+
+/* SECTION HEADINGS */
+
+h2 {
+    color: #303B2F;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 0 16px;
+    overflow-wrap: break-word;
+}
+
+#what h2,
+#who h2,
+#how h2,
+#function h2,
+#remix h2,
+#made h2 {
+    padding: 8px 16px;
+}
+
+
+/* PARAGRAPHS */
+
+p {
+    font-size: 18px;
+    line-height: 28px;
+    margin: 0 0 16px;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+
+/* BOLD TEXT */
+
+strong {
+    font-weight: 700;
+}
+
+
+/* SECTION SPACING */
+
+section {
+    margin: 0 0 32px;
+}
+
+
+/* FUNCTION SUBTITLE */
+
+.function-subtitle {
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    margin: 16px 0 8px;
+}
+
+
+/* INTERACTION INSTRUCTION */
+
+.interaction-instruction {
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+    margin: 0 0 32px;
+}
+
+
+/* RESPONSIVE DEVICE CARD LAYOUT */
+
+.device-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 0 0 32px;
+}
+
+
+/* INDIVIDUAL DEVICE CARDS */
+
+.device-card {
+    background: #303B2F;
+    color: #E8DFC8;
+    width: 192px;
+    max-width: calc(100% - 32px);
+    padding: 16px 16px 32px;
+    border-radius: 16px;
+    text-align: center;
+}
+
+
+/* CARD HEADINGS */
+
+.device-card h3 {
+    color: #E8DFC8;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 700;
+    margin: 16px 0 8px;
+    text-align: center;
+}
+
+
+/* CARD TEXT */
+
+.device-card p {
+    color: #E8DFC8;
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
+
+/* SIGNAL LABELS */
+
+.device-card .signal-label {
+    color: #D9B65D;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0 0 16px;
+}
+
+
+/* LED LIGHTS */
+
+.led {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin: 32px auto;
+}
+
+.green {
+    background: #60934B;
+}
+
+.yellow {
+    background: #E9BA38;
+}
+
+.red {
+    background: #D85B4D;
+}
+
+
+/* INTERACTIVE LED GLOW */
+
+.device-card:hover .green,
+.device-card:focus .green {
+    box-shadow: 0 0 32px #60934B;
+}
+
+.device-card:hover .yellow,
+.device-card:focus .yellow {
+    box-shadow: 0 0 32px #E9BA38;
+}
+
+.device-card:hover .red,
+.device-card:focus .red {
+    box-shadow: 0 0 32px #D85B4D;
+}
+
+
+/* RESPONSIVE IMAGES */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* CONTENT IMAGES */
+
+main img {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    border-radius: 16px;
+}
+
+
+/* FIGURES */
+
+figure {
+    max-width: 720px;
+    margin: 16px auto;
+}
+
+figure img {
+    width: 100%;
+    height: auto;
+}
+
+
+/* IMAGE CAPTIONS */
+
+small,
+figcaption {
+    color: #303B2F;
+    font-size: 14px;
+    line-height: 20px;
+    text-align: center;
+}
+
+figcaption {
+    margin: 8px 0 0;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #303B2F;
+    color: #E8DFC8;
+    padding: 32px 16px;
+    text-align: center;
+}
+
+footer h2 {
+    color: #D9B65D;
+    font-size: 40px;
+    line-height: 48px;
+    max-width: 720px;
+    margin: 0 auto 16px;
+}
+
+footer p {
+    color: #E8DFC8;
+    font-size: 14px;
+    line-height: 20px;
+    max-width: 720px;
+    margin: 0 auto 8px;
+    text-align: center;
+}
+
+footer a {
+    color: #B9C5A5;
+    font-size: 14px;
+    line-height: 20px;
+}
