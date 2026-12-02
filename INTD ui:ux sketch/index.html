@@ -1,0 +1,237 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neighbour Check-in Duo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <figure>
+            <img src="images/1.jpg" alt="The Neighbour Check-in Duo device">
+        </figure>
+
+        <h1>Neighbour Check-in Duo</h1>
+
+        <p>A little spark of connection.</p>
+
+        <nav>
+          
+
+            <ul>
+
+                <li><a href="#what">What it is</a></li>
+
+                <li><a href="#who">Who it's for</a></li>
+
+                <li><a href="#how">How it works</a></li>
+
+                <li><a href="#remix">The remix</a></li>
+
+                <li><a href="#made">How it was made</a></li>
+
+                <li><a href="#source-on-github">Source on GitHub</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- WHAT IT IS -->
+
+        <section id="what">
+
+            <h2>What it is</h2>
+
+            <p>The <strong>Neighbour Check-In Duo</strong> is a pair of devices that my partner and I designed to help neighbours check in with each other. Each neighbour would keep one device in their home. They could turn the knob to choose <strong>OK</strong>, <strong>Check on Me</strong>, or <strong>Help</strong>, then press a button to confirm their choice. We wanted to keep the interaction simple enough that someone could share how they’re doing without having to type out a message or make a call.</p>
+
+        </section>
+
+
+        <!-- WHO IT IS FOR -->
+
+        <section id="who">
+
+            <h2>Who it's for</h2>
+
+            <p>We designed the <strong>Neighbour Check-In Duo</strong> for people who live alone in rural or isolated areas, where homes can be far apart and internet access can be limited or unreliable. We especially thought about older adults who live independently and have a neighbour they trust. If the internet goes out or the cell signal is weak, even a quick message asking someone to stop by can be difficult to send.</p>
+
+            <p>For our user story, I imagined Margaret, a retired school secretary who lives alone on a rural road. Her closest neighbour lives farther down the road, so they don’t always see each other during the day. Most mornings, Margaret makes breakfast, waters her garden, and walks down the driveway to check the mail. One morning, she comes back feeling dizzy and decides she would feel more comfortable if her neighbour stopped by.</p>
+
+            <p>In our concept, Margaret could turn the knob to <strong>Check on Me</strong> and press the button to confirm. Her neighbour’s device would show the same message. I wanted the device to fit into her normal routine, too. On an ordinary morning, she could send <strong>OK</strong> as a quick check-in, and if she needed more immediate support, she could choose <strong>Help</strong>. The idea was to give her a simple way to reach someone nearby without relying on an internet-based messaging app.</p>
+
+            <figure>
+
+                <img src="images/2.jpg" alt="Margaret using the communication device">
+
+                <figcaption>
+                    Older adults living independently in rural and isolated areas.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section id="how">
+
+            <h2>How it works</h2>
+
+            <p>Turning the knob changes the reading from a potentiometer. The Arduino reads that input and tells a servo motor to move the pointer to one of the three labels. Once the pointer lines up with the message the user wants, they press the confirm button. The matching LED lights up so they can see which status they selected.</p>
+
+            <p>For our demo, we showed the same status on both devices to demonstrate what each neighbour would see. The two units were operated separately during the demo. Sending the status wirelessly between them was part of our design concept.</p>
+
+        </section>
+
+
+        <!-- FUNCTION OF THE DEVICE -->
+
+        <section id="function">
+
+            <h2>Function of the Device</h2>
+
+            <p class="function-subtitle">
+                Three signals. One meaningful connection.
+            </p>
+
+            <p class="interaction-instruction">
+                Hover over or focus on each signal to explore its light.
+            </p>
+
+            <div class="device-cards">
+
+                <div class="device-card" tabindex="0">
+
+                    <div class="led green"></div>
+
+                    <h3>OK</h3>
+
+                    <p class="signal-label">Green Light</p>
+
+                    <p>Lets the neighbour know that everything is fine during a regular check-in.</p>
+
+                </div>
+
+
+                <div class="device-card" tabindex="0">
+
+                    <div class="led yellow"></div>
+
+                    <h3>Check on Me</h3>
+
+                    <p class="signal-label">Yellow Light</p>
+
+                    <p>Asks the neighbour to stop by when the user feels unwell or would like someone to check in. It could also be a “let's hang out” signal and have a chat.</p>
+
+                </div>
+
+
+                <div class="device-card" tabindex="0">
+
+                    <div class="led red"></div>
+
+                    <h3>Help</h3>
+
+                    <p class="signal-label">Red Light</p>
+
+                    <p>Signals that the user needs more immediate support from their neighbour.</p>
+
+                </div>
+
+            </div>
+
+            <p>We used both written labels and coloured lights so the user can read the status even if they have trouble telling the colours apart.</p>
+
+            <figure>
+
+                <img src="images/3.jpg" alt="The steps of using the Neighbour Check-in Duo">
+
+                <figcaption>
+                    The steps of how to use the Neighbour Check-in Duo successfully.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+
+        <!-- THE REMIX -->
+
+        <section id="remix">
+
+            <h2>The remix</h2>
+
+            <p>We used two projects from the <em>Arduino Projects Book</em>. From <strong>Project 05, Mood Cue</strong>, we took the idea of turning a knob to move a pointer with a servo motor. In our version, the pointer shows which message the user wants to send. From <strong>Project 02, Spaceship Interface</strong>, we used the pushbutton and LED interaction. We adapted it so the button confirms the choice and the matching light shows the selected status. Putting the two ideas together gave us a simple sequence that we could show on the front of the device.</p>
+
+        </section>
+
+
+        <!-- HOW IT WAS MADE -->
+
+        <section id="made">
+
+            <h2>How it was made</h2>
+
+            <p>We started by sketching where the knob, pointer, button, and LEDs would go. Then we made a cardboard prototype to check the size and see how the components would fit inside. Once we had the circuit in front of us, it was easier to see how much room we needed for the Arduino and the wires.</p>
+
+            <p>We drew the enclosure pieces in Illustrator and laser-cut them from plywood. On the first cut, some of the lines engraved into the wood without cutting all the way through, so we adjusted the file before trying again. We also had to work out where the power cable would come out and how the large wooden button would reach the smaller pushbutton inside.</p>
+
+            <p>While testing the circuit, we noticed that the pointer was landing slightly away from the labels. We adjusted the servo angles in the code so it would line up with each message. Seeing it on the actual device helped me understand why that small detail mattered. If the pointer lands between two labels, it’s hard to tell which message you’re about to confirm.</p>
+
+            <figure>
+
+                <img src="images/4.jpg" alt="Cardboard prototype, Arduino circuits and laser-cutting process">
+
+                <figcaption>
+                    From cardboard prototype to a working physical prototype.
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer id="source-on-github">
+
+        <h2>Neighbour Check-in Duo</h2>
+
+        <p>A little spark of connection.</p>
+
+        <p>Page by Claire. Device made with Angel.</p>
+
+        <p>INTD-216, Emily Carr University, Fall 2026.</p>
+
+        <p>Hand-coded in HTML and CSS.</p>
+
+        <p><a href="https://github.com">Source on GitHub</a></p>
+
+    </footer>
+
+</body>
+
+</html>
